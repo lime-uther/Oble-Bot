@@ -1,0 +1,22 @@
+{
+  "name": "oble_bot",
+  "version": "1.0.0",
+  "description": "A simple chat bot tailored to UPV students",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lime-uther/Oble-Bot.git"
+  },
+  "author": "Uther/Alex",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/lime-uther/Oble-Bot/issues"
+  },
+  "homepage": "https://github.com/lime-uther/Oble-Bot#readme",
+  "dependencies": {
+    "@tas33n/ws3-fca": "^3.4.2"
+  }
+}
